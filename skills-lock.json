@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "design-taste-skill-pack": {
+      "source": "C:\\Users\\Usuario\\Downloads\\taste-skill-beta-v2\\taste-skill",
+      "sourceType": "local",
+      "computedHash": "9cb5ed3e57433178731c20dd987e24f8532a3b6b6240e64de49e0fe9031dd450"
+    },
     "web-design-guidelines": {
       "source": "bh611627/skillcodex",
       "sourceType": "github",
