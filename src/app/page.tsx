@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const logoOptions = [
   {
     title: "01. Marca intacta + dominio ao lado",
@@ -27,46 +29,17 @@ const logoOptions = [
 
 function GovMsLogo({ compact = false }: { compact?: boolean }) {
   return (
-    <div
+    <Image
+      src="/brand/govms-logo.webp"
+      alt="Governo de Mato Grosso do Sul"
+      width={416}
+      height={128}
       className={[
-        "relative flex items-center overflow-hidden bg-[#004F9F] shadow-[0_16px_40px_rgba(0,79,159,0.18)]",
-        compact
-          ? "h-16 w-[248px] rounded-r-[34px] rounded-l-[34px]"
-          : "h-24 w-[468px] rounded-r-[48px] rounded-l-[48px]",
+        "h-auto object-contain",
+        compact ? "w-[220px]" : "w-[416px] max-w-full",
       ].join(" ")}
-      aria-label="Representacao visual GovMS"
-    >
-      <div
-        className={[
-          "absolute inset-y-0 left-0 bg-white",
-          compact ? "w-19 rounded-r-[34px]" : "w-34 rounded-r-[48px]",
-        ].join(" ")}
-      />
-      <div
-        className={[
-          "relative z-10 ml-3 grid place-items-center rounded-full border border-[#E6E7E8] bg-white",
-          compact ? "h-12 w-12" : "h-20 w-20",
-        ].join(" ")}
-      >
-        <div
-          className={[
-            "grid place-items-center rounded-[18%] border-2 border-[#004F9F] bg-[#009E3D] font-extrabold text-[#FFD500]",
-            compact ? "h-7 w-7 text-[10px]" : "h-11 w-11 text-sm",
-          ].join(" ")}
-        >
-          MS
-        </div>
-      </div>
-      <div
-        className={[
-          "relative z-10 flex items-baseline font-extrabold leading-none",
-          compact ? "ml-4 text-[42px]" : "ml-7 text-[74px]",
-        ].join(" ")}
-      >
-        <span className="text-[#FFD500]">GOV</span>
-        <span className="text-white">ms</span>
-      </div>
-    </div>
+      priority
+    />
   );
 }
 
@@ -163,9 +136,8 @@ export default function Home() {
             Formas de mostrar ms.gov.br sem mexer na marca oficial.
           </h1>
           <p className="mt-6 max-w-3xl text-xl font-medium leading-8 text-[#373435]">
-            As opcoes abaixo usam uma representacao simplificada da marca apenas
-            para estudo de layout. Quando escolhermos o caminho, substituimos
-            pelo arquivo oficial em vetor ou PNG aprovado.
+            As opcoes abaixo usam a imagem oficial extraida do manual para
+            estudar composicao, hierarquia e uso do dominio no portal.
           </p>
         </div>
 
