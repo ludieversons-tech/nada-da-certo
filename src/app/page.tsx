@@ -38,7 +38,7 @@ export default function Home() {
             Serviços públicos mais claros, rápidos e fáceis de acessar.
           </h1>
           <p className="mt-7 max-w-2xl text-xl font-medium leading-8 text-[#373435] md:text-2xl md:leading-9">
-            Esta página usa Source Sans 3 para testar leitura, hierarquia e
+            Esta página usa Public Sans para testar leitura, hierarquia e
             presença visual em um portal institucional.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
