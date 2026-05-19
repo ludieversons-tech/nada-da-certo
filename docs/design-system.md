@@ -17,3 +17,13 @@ A cor principal do projeto e da interface e o azul institucional.
 - Conteudo principal: `1440px`
 - Resolucao desktop prioritaria: `1920 x 1080`
 - Mobile prioritario: largura fluida com padding seguro
+
+## Logo Tipografica
+
+- Direcao escolhida: `Faixa Oficial`
+- Texto: `MS.GOV.BR`
+- Fundo da faixa: azul principal `#004F9F`
+- `MS.` em amarelo `#FFD500`
+- `GOV.BR` em branco `#FFFFFF`
+- Altura de referencia do top header: `140px`
+- Fonte da interface e da exploracao tipografica: `Inter`

@@ -13,7 +13,8 @@ const logoOptions = [
   },
   {
     name: "02. Faixa Oficial",
-    note: "Mais parecido com assinatura de governo digital, bom para top header.",
+    note: "Escolhida: fundo azul principal, MS em amarelo e GOV.BR em branco.",
+    selected: true,
     preview: (
       <div className="flex h-[140px] items-center rounded-[70px] bg-[#004F9F] px-12 shadow-[0_18px_44px_rgba(0,79,159,0.18)]">
         <div className="text-[58px] font-extrabold leading-none tracking-[-0.055em]">
@@ -118,7 +119,7 @@ export default function Home() {
                   </p>
                 </div>
                 <span className="w-fit rounded-full bg-[#E6E7E8] px-3 py-1 text-sm font-bold text-[#004F9F]">
-                  140px
+                  {"selected" in option ? "escolhida" : "140px"}
                 </span>
               </div>
 
