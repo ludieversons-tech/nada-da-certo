@@ -16,11 +16,11 @@
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
   --color-neutral: var(--neutral);
-  --font-sans: var(--font-open-sans);
+  --font-sans: var(--font-inter);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-open-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
 }
