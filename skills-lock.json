@@ -6,6 +6,12 @@
       "sourceType": "local",
       "computedHash": "9cb5ed3e57433178731c20dd987e24f8532a3b6b6240e64de49e0fe9031dd450"
     },
+    "premium-frontend-ui": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "skillPath": "skills/premium-frontend-ui/SKILL.md",
+      "computedHash": "e7f3d02a0233beafdd6fe5335427388109b9699ebcdc6a8782a8bada2826d916"
+    },
     "web-design-guidelines": {
       "source": "bh611627/skillcodex",
       "sourceType": "github",
