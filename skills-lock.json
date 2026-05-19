@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "web-design-guidelines": {
+      "source": "bh611627/skillcodex",
+      "sourceType": "github",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "computedHash": "4ce1c781f76af5ec2be0ed5d88a9bf68dcf460b1e2ca45e4a0c3666df0759f83"
+    }
+  }
+}
